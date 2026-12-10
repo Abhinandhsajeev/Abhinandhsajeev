@@ -1,16 +1,28 @@
-## Hi there 👋
+Hi, I'm Abhinandh 👋
 
-<!--
-**Abhinandhsajeev/Abhinandhsajeev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student (B.Sc.) at the University of Europe for Applied Sciences, Potsdam. I'm building my skills in C and C++, with a focus on systems and embedded-style programming.
 
-Here are some ideas to get you started:
+🔎 Looking for: a working student (Werkstudent) role in C/C++ development, in Berlin/Potsdam or remote.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+🌐 Portfolio: abhinandhsajeev.github.io
+
+What I'm working on
+🧱 c-data-structures: dynamic array and linked list in C11 with unit tests, CMake, sanitizers and CI
+🔜 Hash table and min-heap (next commits)
+🔜 Mini shell in C (fork, exec, pipes)
+🔜 Multithreaded benchmark in C++ (std::thread / OpenMP)
+Tech I use and am learning
+	
+Languages	C, C++, HTML
+Tools	Git, GitHub Actions, CMake, gcc/clang, valgrind
+Learning	Linux, concurrency, embedded basics (I2C/SPI/UART), Python
+Studies	Algorithms, operating systems, computer architecture, IT security
+Languages I speak
+
+English · Hindi · Malayalam
+
+Get in touch
+📧 abhinandhsajeev0114@gmail.com
+💼 LinkedIn: abhinandh-sajeev
+🌐 abhinandhsajeev.github.io
 -->
