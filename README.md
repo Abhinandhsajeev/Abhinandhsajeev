@@ -1,8 +1,6 @@
 <h1 align="center">Hi there, I'm Abhinandh Sajeev 👋</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=4000&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=3rd-semester+B.Sc.+Software+Engineering+@+UE+Potsdam;C+%C2%B7+C%2B%2B+%C2%B7+Python+developer;Looking+for+internships+in+Germany" alt="Typing SVG" />
-</p>
+
 
 **3rd-semester B.Sc. Software Engineering @ UE Potsdam · C / C++ / Python · Open to internships & Werkstudent roles**
 
